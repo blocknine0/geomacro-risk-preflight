@@ -1,0 +1,17 @@
+{
+  "name": "geomacro-risk-preflight",
+  "version": "1.0.0",
+  "description": "Fail-closed geopolitical, macro/FX, and critical-mineral pre-execution Risk Gate across 100+ countries (15-tool remote HTTP MCP, Ed25519-signed advisory verdicts).",
+  "author": {
+    "name": "GeoMacro",
+    "url": "https://geomacro.live",
+    "email": "contact@geomacro.live"
+  },
+  "homepage": "https://geomacro.live",
+  "repository": "https://github.com/blocknine0/geomacro-risk-preflight",
+  "license": "MIT",
+  "mcpServers": "./.mcp.json",
+  "skills": [
+    "./skills/geomacro-risk-preflight"
+  ]
+}
